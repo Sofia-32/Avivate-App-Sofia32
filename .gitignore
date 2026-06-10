@@ -1,1 +1,5 @@
 meajor_cleaned_preprocessed.csv
+ai_engine/.env
+ai_engine/venv/
+__pycache__/
+*.pyc
